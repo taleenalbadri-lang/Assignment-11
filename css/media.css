@@ -1,0 +1,42 @@
+/* sm */
+@media (max-width: 576px) {
+    h1 {
+        font-size: 1.2rem !important;
+        font-weight: 700;
+        margin-bottom: -4px !important;
+    }
+
+    .navbar {
+        padding: 8px 0 !important;
+    }
+
+    .header-icon {
+        width: 40px;
+        height: 40px;
+        font-size: large;
+    }
+
+    .btn {
+        font-size: 14px;
+        font-weight: 600;
+        padding: 9px 14px;
+    }
+
+    .nav-img img {
+        width: 37px;
+        height: 37px;
+    }
+
+}
+
+/* md */
+@media (max-width: 850px) {}
+
+/* lg */
+@media (max-width: 1199px) {}
+
+/* xl */
+@media (max-width: 1200px) {}
+
+/* xxl */
+@media (max-width: 1400px) {}
